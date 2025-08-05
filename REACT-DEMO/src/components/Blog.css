@@ -1,0 +1,43 @@
+.blog {
+  background-color: #f4f4f4;
+  padding: 3rem 2rem 4rem 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  font-family: Arial, sans-serif;
+  flex-wrap: wrap;
+}
+
+.blog-tile {
+  background-color: white;
+  border-radius: 10px;
+  padding: 1.5rem 2rem;
+  width: 300px;
+  box-shadow: 0 2px 5px rgb(0 0 0 / 0.1);
+}
+
+.blog-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.blog-header strong {
+  font-size: 1.1rem;
+}
+
+.read-more {
+  color: #0b5ed7;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+}
+
+.blog-tile p {
+  color: #555;
+  line-height: 1.5;
+  margin: 0;
+}

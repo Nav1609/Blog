@@ -1,0 +1,18 @@
+/* Add below inside index.css */
+
+/* Blog tile meta section */
+.meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+/* Centered description */
+.tile-description {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: #555;
+}
